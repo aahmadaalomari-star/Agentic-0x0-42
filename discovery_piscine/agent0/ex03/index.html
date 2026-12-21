@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Newsroom — Front Page</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .editions-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 2rem;
+            max-width: 1200px;
+            margin: 2rem auto;
+            padding: 0 1rem;
+        }
+        .edition-label {
+            font-size: 0.75rem;
+            font-weight: 700;
+            letter-spacing: 0.12em;
+            text-transform: uppercase;
+            color: #888;
+            margin-bottom: 0.5rem;
+        }
+        @media (max-width: 768px) {
+            .editions-grid { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="header-inner">
+            <p class="publication-label">AI-Generated Press</p>
+            <h1 class="publication-name">The Newsroom</h1>
+            <p class="publication-tagline">Powered by prompts. Written by you.</p>
+        </div>
+    </header>
+
+    <div class="editions-grid">
+
+        <article class="article-card">
+            <div class="article-meta">
+                <span class="article-section">Breaking News</span>
+                <span class="article-date" id="article-date-serious"></span>
+            </div>
+            <p class="edition-label">Serious Edition</p>
+            <div class="article-body">
+                            <p>Discovery Piscine at 42 Irbid: From First Python Line to AI‑Powered Code in Days</p>
+            <br>
+            <p>In less than a week, a group of developers in Irbid transformed from Python novices to creators who can summon an AI model with a single API call. The experience, hosted by 42 Irbid in partnership with the AGF, shows how peer‑driven learning can accelerate even seasoned .NET engineers into the world of AI agents.</p>
+            <br>
+            <p>The Discovery Piscine is deliberately teacher‑free; participants learn by tackling challenges together and critiquing each other’s work. Within the first 48 hours, I wrote a simple script that printed “Hello, world” in Python, a language I had never touched before. By the end of the programme, the same script was augmented with a call to the Groq API, pulling in a language model’s response in real time.</p>
+            <br>
+            <p>What makes the approach stand out is its emphasis on rapid iteration. Without formal lectures, the curriculum pushes students to experiment, fail, and share solutions on the spot. For a professional .NET developer like myself, this meant rethinking how I structure code: instead of building monolithic services, I began sketching lightweight agents that delegate tasks to an external AI, a pattern that could reshape future enterprise applications.</p>
+            <br>
+            <p>The community vibe was palpable. As each project was posted on the shared board, peers offered immediate feedback, pointing out both syntactic errors and architectural blind spots. This collective scrutiny not only accelerated skill acquisition but also fostered a sense of ownership over the learning journey—something that traditional classroom settings often lack.</p>
+            <br>
+            <p>“Working side‑by‑side with people who were just as clueless as I was made the whole AI integration feel less like a black‑box and more like a shared experiment,” said a fellow student, who asked to remain anonymous.</p>
+            </div>
+        </article>
+
+        <article class="article-card">
+            <div class="article-meta">
+                <span class="article-section">Satirical Section</span>
+                <span class="article-date" id="article-date-satirical"></span>
+            </div>
+            <p class="edition-label">Satirical Edition</p>
+            <div class="article-body">
+                            <p>Discovery Piscine at 42 Irbid: A Study in Accelerated Self‑Directed Learning</p>
+            <br>
+            <p>The Discovery Piscine, run in collaboration with AGF, advertises a compressed curriculum that turns novices into functional developers within days. According to the schedule, participants progress from writing their first Python scripts to invoking external AI services. The format deliberately excludes formal instructors, relying instead on peer learning and mutual project evaluation.</p>
+            <br>
+            <p>I arrived at the Irbid campus with the expectation of a conventional bootcamp, only to find a room full of laptops and a shared spreadsheet for grading. Within the first twenty‑four hours I produced a simple “Hello, world” Python script, a milestone that the program treats as a prerequisite for the next phase.</p>
+            <br>
+            <p>The subsequent days introduced the Groq API, an endpoint that allows code to request inference from a hosted AI model. By the third day my script was sending HTTP requests to Groq and receiving model responses, a capability the organizers present as a natural progression rather than an extraordinary leap.</p>
+            <br>
+            <p>Evaluation was conducted entirely by fellow participants, each of whom assigned scores and written feedback to their peers. No external faculty intervened, and the process was described as “learning by teaching.” The system assumes that collective judgment is sufficient to maintain quality standards.</p>
+            <br>
+            <p>As a professional .NET developer, I found the experience offered a perspective on integrating AI agents that differs from typical enterprise practices. The piscine encouraged experimentation with language‑agnostic APIs, prompting me to consider how similar patterns might be adopted in my own work.</p>
+            <br>
+            <p>“Three days of swapping roles as teacher and student left us with a working AI call and a new appreciation for peer‑driven assessment,” remarked a fellow participant, noting the understated triumph with characteristic restraint.</p>
+            </div>
+        </article>
+
+    </div>
+
+    <footer class="site-footer">
+        <p>Agentic 0x0 &mdash; Hello, World! &mdash; Discovery Piscine AI</p>
+    </footer>
+
+    <script>
+        const opts = { weekday: "long", year: "numeric", month: "long", day: "numeric" };
+        const dateStr = new Date().toLocaleDateString("en-GB", opts);
+        document.getElementById("article-date-serious").textContent   = dateStr;
+        document.getElementById("article-date-satirical").textContent = dateStr;
+    </script>
+
+</body>
+</html>
